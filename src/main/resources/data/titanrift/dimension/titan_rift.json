@@ -1,0 +1,11 @@
+{
+  "type": "titanrift:titan_rift",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "minecraft:floating_islands",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "titanrift:crystal_barrens"
+    }
+  }
+}

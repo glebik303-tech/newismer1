@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "titanrift:titanium_ore",
+    "titanrift:titan_block",
+    "titanrift:rift_bricks",
+    "titanrift:rift_crystal_ore",
+    "titanrift:rift_launch_pad"
+  ]
+}

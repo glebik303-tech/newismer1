@@ -1,0 +1,23 @@
+{
+  "itemGroup.titanrift": "Titan Rift",
+  "block.titanrift.titanium_ore": "Titanium Ore",
+  "block.titanrift.titan_block": "Block of Titan",
+  "block.titanrift.rift_bricks": "Rift Bricks",
+  "block.titanrift.rift_crystal_ore": "Rift Crystal Ore",
+  "block.titanrift.rift_launch_pad": "Rift Launch Pad",
+  "block.titanrift.rift_portal": "Titan Rift Portal",
+  "item.titanrift.titanium_shard": "Titanium Shard",
+  "item.titanrift.rift_crystal": "Rift Crystal",
+  "item.titanrift.titan_sword": "Titan Sword",
+  "item.titanrift.rift_blade": "Rift Blade",
+  "item.titanrift.rift_helmet": "Rift Helmet",
+  "item.titanrift.rift_chestplate": "Rift Chestplate",
+  "item.titanrift.rift_leggings": "Rift Leggings",
+  "item.titanrift.rift_boots": "Rift Boots",
+  "entity.titanrift.rift_stalker": "Rift Stalker",
+  "entity.titanrift.crystal_golem": "Crystal Golem",
+  "entity.titanrift.void_wisp": "Void Wisp",
+  "message.titanrift.nether_only": "The titan frame only resonates in the Nether...",
+  "tooltip.titanrift.rift_blade": "Right-click: Rift Dash (teleport forward)",
+  "tooltip.titanrift.rift_armor": "Full set: Night Vision and no fall damage"
+}

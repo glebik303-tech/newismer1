@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CCC",
+    "TTT"
+  ],
+  "key": {
+    "C": {
+      "item": "titanrift:rift_crystal"
+    },
+    "T": {
+      "item": "titanrift:titanium_shard"
+    }
+  },
+  "result": {
+    "id": "titanrift:rift_launch_pad",
+    "count": 2
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "itemGroup.titanrift": "Титановый Разлом",
+  "block.titanrift.titanium_ore": "Титаниумная руда",
+  "block.titanrift.titan_block": "Блок титана",
+  "block.titanrift.rift_bricks": "Рифтовые кирпичи",
+  "block.titanrift.rift_crystal_ore": "Руда кристалла Разлома",
+  "block.titanrift.rift_launch_pad": "Рифтовая катапульта",
+  "block.titanrift.rift_portal": "Портал Титанового Разлома",
+  "item.titanrift.titanium_shard": "Осколок титаниума",
+  "item.titanrift.rift_crystal": "Кристалл Разлома",
+  "item.titanrift.titan_sword": "Титановый меч",
+  "item.titanrift.rift_blade": "Клинок Разлома",
+  "item.titanrift.rift_helmet": "Рифтовый шлем",
+  "item.titanrift.rift_chestplate": "Рифтовый нагрудник",
+  "item.titanrift.rift_leggings": "Рифтовые поножи",
+  "item.titanrift.rift_boots": "Рифтовые ботинки",
+  "entity.titanrift.rift_stalker": "Рифтовый охотник",
+  "entity.titanrift.crystal_golem": "Кристальный голем",
+  "entity.titanrift.void_wisp": "Огонёк Бездны",
+  "message.titanrift.nether_only": "Титановая арка резонирует только в Аду...",
+  "tooltip.titanrift.rift_blade": "ПКМ: Рифтовый рывок (телепорт вперёд)",
+  "tooltip.titanrift.rift_armor": "Полный комплект: ночное зрение и отсутствие урона от падения"
+}

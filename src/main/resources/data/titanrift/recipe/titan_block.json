@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "titanrift:titanium_shard"
+    },
+    {
+      "item": "titanrift:titanium_shard"
+    },
+    {
+      "item": "titanrift:titanium_shard"
+    },
+    {
+      "item": "titanrift:titanium_shard"
+    },
+    {
+      "item": "titanrift:titanium_shard"
+    },
+    {
+      "item": "titanrift:titanium_shard"
+    },
+    {
+      "item": "titanrift:titanium_shard"
+    },
+    {
+      "item": "titanrift:titanium_shard"
+    },
+    {
+      "item": "titanrift:titanium_shard"
+    }
+  ],
+  "result": {
+    "id": "titanrift:titan_block",
+    "count": 1
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.5,
+  "downfall": 0.0,
+  "effects": {
+    "sky_color": 2756688,
+    "fog_color": 3874158,
+    "water_color": 6963152,
+    "water_fog_color": 2756688
+  },
+  "carvers": [],
+  "features": [
+    [],
+    [],
+    [],
+    [
+      "titanrift:rift_dungeon"
+    ],
+    [],
+    [],
+    [
+      "titanrift:rift_crystal_ore"
+    ],
+    [],
+    [],
+    [],
+    []
+  ],
+  "spawn_costs": {},
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [],
+    "misc": [],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": [],
+    "monster": [
+      {
+        "type": "titanrift:rift_stalker",
+        "weight": 60,
+        "minCount": 1,
+        "maxCount": 3
+      },
+      {
+        "type": "titanrift:crystal_golem",
+        "weight": 12,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "titanrift:void_wisp",
+        "weight": 40,
+        "minCount": 1,
+        "maxCount": 2
+      }
+    ]
+  }
+}

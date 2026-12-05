@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CCC",
+    "C C"
+  ],
+  "key": {
+    "C": {
+      "item": "titanrift:rift_crystal"
+    }
+  },
+  "result": {
+    "id": "titanrift:rift_helmet",
+    "count": 1
+  }
+}
